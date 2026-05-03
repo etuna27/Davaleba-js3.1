@@ -1,5 +1,7 @@
 function fullname (firstName, lastName){
     return firstName +" "+  "გვარია"+" "+ lastName
 }
-let result=fullname("ეთუნას","ნატროშვილი")
-console.log(result)
+
+let result=fullname("ეთუნას","ნატროშვილი");
+
+console.log(result);

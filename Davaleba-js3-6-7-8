@@ -19,14 +19,14 @@ let car = {
 
 }
 
-console.log(car.getOwnerCount())
+console.log(car.getOwnerCount());
 
 function addOwner(firstNane, lastName, age){
     let owner = { "სახელი": firstNane, "გვარი": lastName, "ასაკი": age }
     car.owners.push(owner);
 }
 
-addOwner("ეთუნა", "ნატროშვილი", 28)
-console.log(car.getOwnerCount())
+addOwner("ეთუნა", "ნატროშვილი", 28);
+console.log(car.getOwnerCount());
 
-car.printOwners()
+car.printOwners();
