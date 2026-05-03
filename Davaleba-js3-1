@@ -10,4 +10,4 @@ function namravli(m, n) {
     return m * n;
 }
 
-console.log(namravli(8, 9))
+console.log(namravli(8, 9));
