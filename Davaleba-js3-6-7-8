@@ -1,0 +1,32 @@
+let car = {
+    make: "Toyota",
+    model: "camry",
+    age: "2014",
+    owners: [
+        { "სახელი": "გიორგი", "გვარი": "გიორგაძე", "ასაკი": 21 },
+        { "სახელი": "ანა", "გვარი": "ანიძე", "ასაკი": 34 },
+        { "სახელი": "ია", "გვარი": "იაძე", "ასაკი": 18 },
+        { "სახელი": "დოდო", "გვარი": "დოდეშვილი", "ასაკი": 57 }
+    ],
+    getOwnerCount(){
+        return this.owners.length
+    },
+    printOwners(){
+        this.owners.forEach((owner) => {
+            console.log(owner.სახელი + " " + owner.ასაკი);
+        })
+    }
+
+}
+
+console.log(car.getOwnerCount())
+
+function addOwner(firstNane, lastName, age){
+    let owner = { "სახელი": firstNane, "გვარი": lastName, "ასაკი": age }
+    car.owners.push(owner);
+}
+
+addOwner("ეთუნა", "ნატროშვილი", 28)
+console.log(car.getOwnerCount())
+
+car.printOwners()

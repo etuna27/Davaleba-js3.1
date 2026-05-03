@@ -1,0 +1,14 @@
+function sum(a, b){
+    let lowerNumber = a <= b ? a : b;
+    let higherNumber = b >= a ? b : a;
+
+    var sum = 0;
+    for(let i = lowerNumber; i <= higherNumber; i++)
+    {
+        sum += i;
+    }
+
+    return sum;
+}
+
+console.log(sum(1, 5))

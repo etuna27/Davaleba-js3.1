@@ -1,0 +1,13 @@
+function namravli(m, n) {
+
+    if (m > n) {
+        return m * m
+    } 
+    else if (n > m) {
+        return n * n
+    } 
+    
+    return m * n;
+}
+
+console.log(namravli(8, 9))
